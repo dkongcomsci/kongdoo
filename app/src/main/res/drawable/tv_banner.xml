@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Deep Obsidian Background -->
+    <path
+        android:fillColor="#0B0D14"
+        android:pathData="M0,0h320v180h-320z" />
+
+    <!-- Subtle Ambient Cyan Diagonal Panel -->
+    <path
+        android:fillColor="#0D00E5FF"
+        android:pathData="M0,0 L150,0 L108,180 L0,180 Z" />
+
+    <!-- Outer Crisp Border -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1E2433"
+        android:strokeWidth="2"
+        android:pathData="M4,4 L316,4 L316,176 L4,176 Z" />
+
+    <!-- Left K-Prism Rounded Obsidian Tile (28..112, 46..130) -->
+    <path
+        android:fillColor="#121620"
+        android:strokeColor="#1E2433"
+        android:strokeWidth="1.5"
+        android:pathData="M42,44 L98,44 Q112,44 112,58 L112,114 Q112,128 98,128 L42,128 Q28,128 28,114 L28,58 Q28,44 42,44 Z" />
+
+    <!-- K-Prism Emblem inside Tile -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M45,60 L53,60 L53,112 L45,112 Z" />
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M53,85 L77,60 L88,60 L61,89 Z" />
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M57,83 L67,83 L88,112 L76,112 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M67,76 L67,96 L84,86 Z" />
+
+    <!-- Crisp Vector Wordmark: "kongdoo" in Pure White -->
+    <!-- k -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M134,64 L134,98 M149,76 L135,88 L150,98" />
+    <!-- o -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.2"
+        android:pathData="M167,76 A10,11 0 1,0 167.01,76 Z" />
+    <!-- n -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M186,98 L186,76 M186,83 Q190,75 197,76 Q203,77 203,85 L203,98" />
+    <!-- g -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M229,76 A9.5,10.5 0 1,0 229,97 M230,76 L230,104 Q230,112 220,112 Q215,112 213,109" />
+    <!-- d -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M256,76 A9.5,10.5 0 1,0 256,97 M257,64 L257,98" />
+    <!-- o -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.2"
+        android:pathData="M275,76 A9.5,10.5 0 1,0 275.01,76 Z" />
+    <!-- o -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.2"
+        android:pathData="M298,76 A9.5,10.5 0 1,0 298.01,76 Z" />
+
+    <!-- Electric Cyan Accent Bar + Gold Prism Dot Beneath Wordmark -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M132,120 L218,120 L218,125 L132,125 Z" />
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M230,119 A3.5,3.5 0 1,1 229.99,119 Z" />
+    <path
+        android:fillColor="#2A3447"
+        android:pathData="M241,120 L294,120 L294,125 L241,125 Z" />
+
+    <!-- Bottom 7-Segment Streaming Color Spectrum Bar -->
+    <!-- 1. Netflix -->
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M6,170 L50,170 L50,175 L6,175 Z" />
+    <!-- 2. Prime Video -->
+    <path
+        android:fillColor="#00A8E1"
+        android:pathData="M50,170 L94,170 L94,175 L50,175 Z" />
+    <!-- 3. Disney+ -->
+    <path
+        android:fillColor="#113CCF"
+        android:pathData="M94,170 L138,170 L138,175 L94,175 Z" />
+    <!-- 4. HBO Max -->
+    <path
+        android:fillColor="#991EEB"
+        android:pathData="M138,170 L182,170 L182,175 L138,175 Z" />
+    <!-- 5. Crunchyroll -->
+    <path
+        android:fillColor="#F47521"
+        android:pathData="M182,170 L226,170 L226,175 L182,175 Z" />
+    <!-- 6. iQIYI -->
+    <path
+        android:fillColor="#00C234"
+        android:pathData="M226,170 L270,170 L270,175 L226,175 Z" />
+    <!-- 7. Bilibili -->
+    <path
+        android:fillColor="#00A1D6"
+        android:pathData="M270,170 L314,170 L314,175 L270,175 Z" />
+</vector>

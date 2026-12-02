@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cinematic 10-Foot Leanback Palette -->
+    <color name="void_bg">#0B0D14</color>
+    <color name="rail_bg">#0E111A</color>
+    <color name="obsidian_surface">#121620</color>
+    <color name="surface_elevated">#181D2B</color>
+    <color name="highlight_border">#1E2433</color>
+
+    <!-- Focus & Accents -->
+    <color name="cyan_accent">#00E5FF</color>
+    <color name="cyan_dim">#00B8D4</color>
+    <color name="cyan_tint_bg">#2200E5FF</color>
+    <color name="white_focus">#FFFFFF</color>
+    <color name="imdb_gold">#FFB300</color>
+    <color name="imdb_badge_bg">#DD161205</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#E2E2EC</color>
+    <color name="text_secondary">#BAC9CC</color>
+    <color name="text_muted">#7E8B99</color>
+    <color name="text_on_cyan">#081018</color>
+
+    <!-- Scrims & Badges -->
+    <color name="scrim_solid">#F20B0D14</color>
+    <color name="scrim_mid">#990B0D14</color>
+    <color name="scrim_light">#1F0B0D14</color>
+    <color name="rank_badge_bg">#CC0B0D14</color>
+    <color name="transparent">#00000000</color>
+</resources>

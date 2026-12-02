@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Deep Obsidian Full Background -->
+    <path
+        android:fillColor="#0B0D14"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- Subtle Obsidian Inner Rounded Tile -->
+    <path
+        android:fillColor="#121620"
+        android:strokeColor="#1E2433"
+        android:strokeWidth="1.5"
+        android:pathData="M24,12 L84,12 Q96,12 96,24 L96,84 Q96,96 84,96 L24,96 Q12,96 12,84 L12,24 Q12,12 24,12 Z" />
+
+    <!-- Subtle Cyan Ambient Prism Glow -->
+    <path
+        android:fillColor="#1400E5FF"
+        android:pathData="M30,27 L78,27 L58,81 L30,81 Z" />
+
+    <!-- K-Prism: Bold Geometric K Vertical Stem (Electric Cyan) -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M31,27 L41,27 L41,81 L31,81 Z" />
+
+    <!-- K-Prism: Bold Geometric K Upper-Right Diagonal (Electric Cyan) -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M41,53 L66,27 L78,27 L50,57 Z" />
+
+    <!-- K-Prism: Warm Gold Lower-Right Prism Diagonal Bar -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M45,51 L56,51 L78,81 L65,81 Z" />
+
+    <!-- K-Prism: Pure White Play Triangle Pointing Right -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M56,43 L56,65 L74,54 Z" />
+</vector>

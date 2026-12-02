@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">kongdoo (กรองดู)</string>
+    <string name="app_brand_title">kongdoo</string>
+    <string name="app_brand_sub">กรองดู</string>
+
+    <!-- Left Navigation Rail -->
+    <string name="nav_home">หน้าหลัก</string>
+    <string name="nav_top10">Top 10</string>
+    <string name="nav_trending">มาแรง</string>
+    <string name="nav_newest">มาใหม่</string>
+    <string name="nav_platforms">แพลตฟอร์ม</string>
+
+    <!-- Filters & Categories -->
+    <string name="platform_all">ทั้งหมด</string>
+    <string name="category_all">ทั้งหมด</string>
+    <string name="category_movie">ภาพยนตร์</string>
+    <string name="category_series">ซีรีส์</string>
+    <string name="category_anime">อนิเมะ</string>
+
+    <!-- Home Sections -->
+    <string name="section_trending">กำลังมาแรงวันนี้</string>
+    <string name="section_top10">Top 10 ในไทย</string>
+    <string name="section_newest">มาใหม่ล่าสุด</string>
+
+    <!-- Hero & Actions -->
+    <string name="btn_watch_now">▶ เปิดดูเลย</string>
+    <string name="btn_details">รายละเอียด</string>
+    <string name="sort_label_format">เรียง: %1$s</string>
+
+    <!-- Detail Screen -->
+    <string name="detail_back_hint">← กด Back เพื่อกลับ</string>
+    <string name="detail_watch_in_app">เปิดดูในแอปหลัก</string>
+    <string name="detail_similar">เรื่องที่คล้ายกัน</string>
+    <string name="detail_imdb_format">★ IMDb %1$.1f</string>
+    <string name="detail_imdb_na">★ IMDb N/A</string>
+    <string name="card_imdb_format">★ %1$.1f</string>
+    <string name="detail_episode_updated_format">%1$s • อัปเดต %2$s</string>
+
+    <!-- Feedback & States -->
+    <string name="loading_catalog">กำลังโหลดรายการแนะนำ...</string>
+    <string name="empty_results">ไม่พบรายการที่ตรงกับตัวกรอง</string>
+    <string name="toast_opening_app">กำลังเปิด %1$s...</string>
+    <string name="toast_opening_store">ยังไม่พบแอป %1$s กำลังเปิด Play Store / ลิงก์สำรอง...</string>
+    <string name="toast_launch_failed">ไม่สามารถเปิด %1$s ได้</string>
+</resources>
