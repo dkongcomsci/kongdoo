@@ -1,11 +1,11 @@
-package com.dooraidee.tv.launcher
+package com.kongdoo.tv.launcher
 
 import android.app.SearchManager
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
-import com.dooraidee.tv.model.MediaItem
-import com.dooraidee.tv.model.Platform
+import com.kongdoo.tv.model.MediaItem
+import com.kongdoo.tv.model.Platform
 import java.net.URI
 import java.net.URLEncoder
 import java.nio.charset.StandardCharsets

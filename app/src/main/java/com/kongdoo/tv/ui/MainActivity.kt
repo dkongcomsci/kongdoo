@@ -1,4 +1,4 @@
-package com.dooraidee.tv.ui
+package com.kongdoo.tv.ui
 
 import android.os.Bundle
 import android.view.KeyEvent
@@ -16,14 +16,14 @@ import androidx.recyclerview.widget.GridLayoutManager
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import coil.load
-import com.dooraidee.tv.BuildConfig
-import com.dooraidee.tv.R
-import com.dooraidee.tv.data.CatalogRepository
-import com.dooraidee.tv.launcher.AppLauncher
-import com.dooraidee.tv.model.Category
-import com.dooraidee.tv.model.MediaItem
-import com.dooraidee.tv.model.Platform
-import com.dooraidee.tv.model.SortMode
+import com.kongdoo.tv.BuildConfig
+import com.kongdoo.tv.R
+import com.kongdoo.tv.data.CatalogRepository
+import com.kongdoo.tv.launcher.AppLauncher
+import com.kongdoo.tv.model.Category
+import com.kongdoo.tv.model.MediaItem
+import com.kongdoo.tv.model.Platform
+import com.kongdoo.tv.model.SortMode
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job

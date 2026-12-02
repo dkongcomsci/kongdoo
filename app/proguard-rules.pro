@@ -1,4 +1,4 @@
-# DooraideeTV ProGuard / R8 Rules
+# KongdooTV ProGuard / R8 Rules
 
 # Keep Kotlin metadata & coroutines safe
 -dontwarn kotlinx.coroutines.**
@@ -12,6 +12,6 @@
 -dontwarn okhttp3.**
 
 # Keep AndroidManifest-referenced activities & Serializable models
--keep public class com.dooraidee.tv.ui.MainActivity
--keep public class com.dooraidee.tv.ui.DetailActivity
--keep class com.dooraidee.tv.model.** { *; }
+-keep public class com.kongdoo.tv.ui.MainActivity
+-keep public class com.kongdoo.tv.ui.DetailActivity
+-keep class com.kongdoo.tv.model.** { *; }

@@ -33,7 +33,7 @@
 ## โครงสร้างโปรเจกต์
 
 ```text
-app/src/main/java/com/dooraidee/tv/
+app/src/main/java/com/kongdoo/tv/
 ├── data/       # API clients (TMDB, OMDb, AniList, JustWatch, YouTube), CatalogRepository, SampleCatalog
 ├── launcher/   # AppLauncher สำหรับเปิดแอปสตรีมมิ่ง / Deep Link / Play Store fallback
 ├── model/      # MediaItem, Platform, Category, SortMode
@@ -81,7 +81,7 @@ app/src/main/java/com/dooraidee/tv/
 4. กด **อนุญาต (Allow)** บนหน้าจอทีวีเมื่อมีหน้าต่างขอสิทธิ์ ADB
 
 ### รันบน Android TV Emulator
-หากสร้าง AVD ชื่อ `dooraidee_tv` ไว้แล้ว สามารถรัน:
+หากสร้าง AVD ชื่อ `kongdoo_tv` ไว้แล้ว สามารถรัน:
 ```bat
 launch-emulator.bat
 ```

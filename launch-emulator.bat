@@ -4,8 +4,8 @@ set "SDK=%LOCALAPPDATA%\Android\Sdk"
 set "EMU=%SDK%\emulator\emulator.exe"
 set "ADB=%SDK%\platform-tools\adb.exe"
 
-echo Starting Kongdoo Android TV Emulator (dooraidee_tv)...
-start "" "%EMU%" -avd dooraidee_tv -no-audio
+echo Starting Kongdoo Android TV Emulator (kongdoo_tv)...
+start "" "%EMU%" -avd kongdoo_tv -no-audio
 
 echo Waiting for Android TV to finish booting...
 "%ADB%" wait-for-device
@@ -20,6 +20,6 @@ echo Installing latest Kongdoo TV APK...
 "%ADB%" install -r "%~dp0app\build\outputs\apk\release\app-release.apk"
 
 echo Launching Kongdoo TV app...
-"%ADB%" shell am start -n com.dooraidee.tv/.ui.MainActivity
+"%ADB%" shell am start -n com.kongdoo.tv/.ui.MainActivity
 echo Done! Use Arrow keys = D-pad, Enter = OK, Esc = Back.
 pause

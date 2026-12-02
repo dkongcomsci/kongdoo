@@ -1,4 +1,4 @@
-package com.dooraidee.tv.ui
+package com.kongdoo.tv.ui
 
 import android.content.Context
 import android.graphics.Color

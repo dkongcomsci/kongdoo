@@ -1,4 +1,4 @@
-package com.dooraidee.tv.ui
+package com.kongdoo.tv.ui
 
 import android.content.res.ColorStateList
 import android.view.LayoutInflater
@@ -11,8 +11,8 @@ import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.RecyclerView
 import coil.load
-import com.dooraidee.tv.R
-import com.dooraidee.tv.model.MediaItem
+import com.kongdoo.tv.R
+import com.kongdoo.tv.model.MediaItem
 
 class MediaCardAdapter(
     private val isGrid: Boolean = false,

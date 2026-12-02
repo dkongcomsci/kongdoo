@@ -1,11 +1,11 @@
-package com.dooraidee.tv
+package com.kongdoo.tv
 
-import com.dooraidee.tv.data.JustWatchClient
-import com.dooraidee.tv.launcher.AppLauncher
-import com.dooraidee.tv.launcher.LaunchTarget
-import com.dooraidee.tv.model.Category
-import com.dooraidee.tv.model.MediaItem
-import com.dooraidee.tv.model.Platform
+import com.kongdoo.tv.data.JustWatchClient
+import com.kongdoo.tv.launcher.AppLauncher
+import com.kongdoo.tv.launcher.LaunchTarget
+import com.kongdoo.tv.model.Category
+import com.kongdoo.tv.model.MediaItem
+import com.kongdoo.tv.model.Platform
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test

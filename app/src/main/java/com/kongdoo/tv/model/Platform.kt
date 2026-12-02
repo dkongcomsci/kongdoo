@@ -1,4 +1,4 @@
-package com.dooraidee.tv.model
+package com.kongdoo.tv.model
 
 enum class Platform(
     val id: String,

@@ -1,12 +1,12 @@
-package com.dooraidee.tv
+package com.kongdoo.tv
 
-import com.dooraidee.tv.data.CatalogRepository
-import com.dooraidee.tv.data.SampleCatalog
-import com.dooraidee.tv.data.TmdbClient
-import com.dooraidee.tv.model.Category
-import com.dooraidee.tv.model.MediaItem
-import com.dooraidee.tv.model.Platform
-import com.dooraidee.tv.model.SortMode
+import com.kongdoo.tv.data.CatalogRepository
+import com.kongdoo.tv.data.SampleCatalog
+import com.kongdoo.tv.data.TmdbClient
+import com.kongdoo.tv.model.Category
+import com.kongdoo.tv.model.MediaItem
+import com.kongdoo.tv.model.Platform
+import com.kongdoo.tv.model.SortMode
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

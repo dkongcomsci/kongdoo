@@ -1,4 +1,4 @@
-package com.dooraidee.tv.ui
+package com.kongdoo.tv.ui
 
 import android.view.LayoutInflater
 import android.view.View
@@ -6,10 +6,10 @@ import android.view.ViewGroup
 import android.widget.TextView
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import com.dooraidee.tv.R
-import com.dooraidee.tv.model.Category
-import com.dooraidee.tv.model.Platform
-import com.dooraidee.tv.model.SortMode
+import com.kongdoo.tv.R
+import com.kongdoo.tv.model.Category
+import com.kongdoo.tv.model.Platform
+import com.kongdoo.tv.model.SortMode
 
 class GridHeaderAdapter(
     private val onPlatformSelected: (Platform?) -> Unit,

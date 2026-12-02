@@ -1,4 +1,4 @@
-package com.dooraidee.tv.data
+package com.kongdoo.tv.data
 
 import org.json.JSONObject
 import java.util.concurrent.ConcurrentHashMap

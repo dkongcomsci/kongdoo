@@ -1,8 +1,8 @@
-package com.dooraidee.tv.data
+package com.kongdoo.tv.data
 
-import com.dooraidee.tv.model.Category
-import com.dooraidee.tv.model.MediaItem
-import com.dooraidee.tv.model.Platform
+import com.kongdoo.tv.model.Category
+import com.kongdoo.tv.model.MediaItem
+import com.kongdoo.tv.model.Platform
 import org.json.JSONObject
 
 class YouTubeClient(private val apiKey: String) {

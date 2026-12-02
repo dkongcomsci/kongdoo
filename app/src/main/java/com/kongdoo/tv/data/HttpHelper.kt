@@ -1,4 +1,4 @@
-package com.dooraidee.tv.data
+package com.kongdoo.tv.data
 
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -23,7 +23,7 @@ internal object HttpHelper {
                     connectTimeout = CONNECT_TIMEOUT_MS
                     readTimeout = READ_TIMEOUT_MS
                     setRequestProperty("Accept", "application/json")
-                    setRequestProperty("User-Agent", "DooraideeTV/1.0")
+                    setRequestProperty("User-Agent", "KongdooTV/1.0")
                     headers.forEach { (k, v) -> setRequestProperty(k, v) }
                 }
                 if (connection.responseCode !in 200..299) return@withContext null
@@ -51,7 +51,7 @@ internal object HttpHelper {
                 doOutput = true
                 setRequestProperty("Content-Type", "application/json; charset=UTF-8")
                 setRequestProperty("Accept", "application/json")
-                setRequestProperty("User-Agent", "DooraideeTV/1.0")
+                setRequestProperty("User-Agent", "KongdooTV/1.0")
                 headers.forEach { (k, v) -> setRequestProperty(k, v) }
             }
             OutputStreamWriter(connection.outputStream, StandardCharsets.UTF_8).use { writer ->

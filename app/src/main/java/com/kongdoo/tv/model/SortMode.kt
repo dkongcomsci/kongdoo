@@ -1,4 +1,4 @@
-package com.dooraidee.tv.model
+package com.kongdoo.tv.model
 
 enum class SortMode(val displayNameTh: String) {
     NEWEST("มาใหม่ล่าสุด"),

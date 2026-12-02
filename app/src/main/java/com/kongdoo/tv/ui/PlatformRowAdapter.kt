@@ -1,4 +1,4 @@
-package com.dooraidee.tv.ui
+package com.kongdoo.tv.ui
 
 import android.view.LayoutInflater
 import android.view.View
@@ -7,9 +7,9 @@ import android.widget.TextView
 import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import com.dooraidee.tv.R
-import com.dooraidee.tv.model.MediaItem
-import com.dooraidee.tv.model.Platform
+import com.kongdoo.tv.R
+import com.kongdoo.tv.model.MediaItem
+import com.kongdoo.tv.model.Platform
 
 class PlatformRowAdapter(
     private val onItemClick: (MediaItem) -> Unit,

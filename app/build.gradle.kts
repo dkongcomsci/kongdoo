@@ -16,11 +16,11 @@ fun localProp(key: String): String =
     localProperties.getProperty(key, "").trim().replace("\"", "\\\"")
 
 android {
-    namespace = "com.dooraidee.tv"
+    namespace = "com.kongdoo.tv"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.dooraidee.tv"
+        applicationId = "com.kongdoo.tv"
         minSdk = 24
         targetSdk = 35
         versionCode = 1

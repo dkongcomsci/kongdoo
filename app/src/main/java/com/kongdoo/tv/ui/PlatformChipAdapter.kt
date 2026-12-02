@@ -1,4 +1,4 @@
-package com.dooraidee.tv.ui
+package com.kongdoo.tv.ui
 
 import android.content.res.ColorStateList
 import android.graphics.Color
@@ -8,8 +8,8 @@ import android.view.ViewGroup
 import android.widget.TextView
 import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.RecyclerView
-import com.dooraidee.tv.R
-import com.dooraidee.tv.model.Platform
+import com.kongdoo.tv.R
+import com.kongdoo.tv.model.Platform
 
 class PlatformChipAdapter(
     private val onPlatformSelected: (Platform?) -> Unit

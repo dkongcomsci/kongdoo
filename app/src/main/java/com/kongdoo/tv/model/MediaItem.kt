@@ -1,4 +1,4 @@
-package com.dooraidee.tv.model
+package com.kongdoo.tv.model
 
 import java.io.Serializable
 
